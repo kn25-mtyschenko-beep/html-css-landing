@@ -1,0 +1,392 @@
+:root {
+  font-family: "Nunito Sans", Arial, sans-serif;
+  color: #090a0d;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  background: #fff;
+  --pink: #ff6081;
+  --blue: #3982f6;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.landing {
+  position: relative;
+  display: flex;
+  min-height: 100vh;
+  flex-direction: column;
+  overflow: hidden;
+  background: linear-gradient(90deg, var(--pink) 0 43.85%, #fff 43.85% 100%);
+}
+
+.site-header {
+  z-index: 1;
+  display: flex;
+  width: min(100% - 64px, 884px);
+  height: 76px;
+  align-items: center;
+  justify-content: space-between;
+  margin: 0 auto;
+}
+
+.brand {
+  font-size: 24px;
+  font-weight: 800;
+  letter-spacing: 0.4px;
+}
+
+.navigation {
+  display: flex;
+  align-items: center;
+  gap: 27px;
+}
+
+.nav-link {
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 0.4px;
+  text-transform: uppercase;
+  transition: color 160ms ease;
+}
+
+.nav-link:hover {
+  color: var(--blue);
+}
+
+.nav-link.active {
+  font-weight: 800;
+}
+
+.button {
+  display: inline-flex;
+  min-height: 60px;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--blue);
+  border-radius: 4px;
+  color: var(--blue);
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 0.8px;
+  text-align: center;
+  text-transform: uppercase;
+  transition: background-color 160ms ease, color 160ms ease, transform 160ms ease;
+}
+
+.button:hover {
+  transform: translateY(-2px);
+}
+
+.button-primary {
+  min-width: 212px;
+  background: var(--blue);
+  color: #fff;
+}
+
+.button-primary:hover {
+  background: #246fe8;
+}
+
+.button-outline {
+  min-width: 153px;
+  background: #fff;
+}
+
+.button-outline:hover {
+  background: #eff5ff;
+}
+
+.button-small {
+  min-width: 91px;
+  min-height: 41px;
+  letter-spacing: 1px;
+}
+
+.hero {
+  display: grid;
+  width: min(100% - 64px, 884px);
+  min-height: 420px;
+  flex: 0 0 420px;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  margin: 2px auto 0;
+}
+
+.hero-copy {
+  z-index: 1;
+  align-self: center;
+  padding-bottom: 8px;
+}
+
+.hero-copy h1 {
+  margin: 0 0 30px;
+  font-size: clamp(34px, 3.6vw, 40px);
+  font-weight: 800;
+  letter-spacing: 1.3px;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
+.hero-copy p {
+  margin: 0;
+  font-size: 17px;
+  font-weight: 600;
+  letter-spacing: 0.35px;
+  line-height: 1.55;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 21px;
+  margin-top: 34px;
+}
+
+.hero-art {
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  justify-content: center;
+  margin-left: 4px;
+}
+
+.hero-art svg {
+  display: block;
+  width: min(100%, 440px);
+  height: auto;
+  overflow: visible;
+}
+
+.partners {
+  display: flex;
+  width: min(100% - 64px, 545px);
+  min-height: 112px;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 14px 18px;
+  margin: 35px auto 0;
+  transform: translateX(40px);
+}
+
+.partner-icon {
+  display: flex;
+  width: 53px;
+  height: 53px;
+  flex: 0 0 53px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #dedede;
+  color: #050505;
+  font-family: Arial, sans-serif;
+  font-weight: 800;
+}
+
+.google {
+  font-size: 36px;
+  font-weight: 700;
+}
+
+.facebook {
+  padding-top: 7px;
+  border: 7px solid #dedede;
+  background: #050505;
+  color: #dedede;
+  font-size: 28px;
+}
+
+.youtube {
+  flex-direction: column;
+  font-size: 11px;
+  line-height: 0.9;
+  letter-spacing: -0.6px;
+}
+
+.youtube span:last-child {
+  padding: 1px 3px;
+  border-radius: 2px;
+  background: #050505;
+  color: #dedede;
+}
+
+.linkedin {
+  font-size: 27px;
+  letter-spacing: -2px;
+}
+
+.magento svg {
+  width: 25px;
+  height: 29px;
+  fill: currentColor;
+}
+
+.partner-word {
+  align-self: center;
+  color: #050505;
+  font-family: Arial, sans-serif;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.fiverr {
+  font-size: 21px;
+  letter-spacing: -1.3px;
+}
+
+.netflix {
+  font-size: 16px;
+  letter-spacing: -0.5px;
+}
+
+@media (min-width: 1400px) {
+  .site-header,
+  .hero {
+    width: min(100% - 80px, 1000px);
+  }
+
+  .hero {
+    min-height: 480px;
+  }
+}
+
+@media (max-width: 760px) {
+  .landing {
+    min-height: 100vh;
+    background: linear-gradient(180deg, var(--pink) 0 42%, #fff 42% 100%);
+  }
+
+  .site-header {
+    width: min(100% - 36px, 560px);
+    height: auto;
+    min-height: 76px;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 16px 0 8px;
+  }
+
+  .brand {
+    font-size: 22px;
+  }
+
+  .navigation {
+    gap: 14px;
+  }
+
+  .nav-link {
+    font-size: 12px;
+  }
+
+  .button-small {
+    min-width: 69px;
+    min-height: 34px;
+    font-size: 11px;
+  }
+
+  .hero {
+    width: min(100% - 40px, 560px);
+    min-height: 0;
+    flex: 1 0 auto;
+    grid-template-columns: 1fr;
+    gap: 10px;
+    margin-top: 24px;
+  }
+
+  .hero-copy {
+    padding: 8px 0 0;
+  }
+
+  .hero-copy h1 {
+    margin-bottom: 20px;
+    font-size: clamp(32px, 7vw, 40px);
+    white-space: normal;
+  }
+
+  .hero-copy p {
+    font-size: 15px;
+  }
+
+  .desktop-break {
+    display: none;
+  }
+
+  .hero-actions {
+    gap: 12px;
+    margin-top: 24px;
+  }
+
+  .button {
+    min-height: 52px;
+    font-size: 13px;
+  }
+
+  .button-primary {
+    min-width: 175px;
+  }
+
+  .button-outline {
+    min-width: 135px;
+  }
+
+  .hero-art {
+    max-width: 420px;
+    margin: 0 auto;
+  }
+
+  .partners {
+    width: min(100% - 40px, 430px);
+    min-height: 100px;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    margin: 0 auto 25px;
+    transform: none;
+  }
+
+  .partner-icon {
+    width: 45px;
+    height: 45px;
+    flex-basis: 45px;
+  }
+}
+
+@media (max-width: 420px) {
+  .site-header {
+    justify-content: center;
+  }
+
+  .navigation {
+    width: 100%;
+    justify-content: space-between;
+    gap: 8px;
+  }
+
+  .hero {
+    margin-top: 15px;
+  }
+
+  .hero-actions {
+    flex-wrap: wrap;
+  }
+
+  .hero-actions .button {
+    flex: 1 1 145px;
+    min-width: 0;
+  }
+}
